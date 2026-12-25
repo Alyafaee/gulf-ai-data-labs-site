@@ -1,25 +1,134 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07182b">
-<link rel="icon" type="image/png" href="gulf-ai-emblem.png"><link rel="apple-touch-icon" href="gulf-ai-emblem.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07182b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="gulf-ai-emblem.png">
+<link rel="apple-touch-icon" href="gulf-ai-emblem.png">
 <meta name="description" content="Gulf AI Data Labs شركة بحرينية ناشئة تعمل على خدمات البيانات وتقييم أنظمة الذكاء الاصطناعي مع التركيز على اللغة العربية الخليجية.">
 <title>Gulf AI Data Labs | ذكاء بشري. ذكاء اصطناعي أفضل.</title>
 <style>
 :root{--ink:#10243a;--navy:#07182b;--navy2:#0d2945;--blue:#55c4e8;--mint:#8be0c2;--paper:#f5f8fb;--muted:#62758a;--line:#dce6ef;--white:#fff;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.85;background:#fff}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}a{color:inherit}.top{background:var(--navy);color:#d7e5f2;font-size:13px}.top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}.top strong{color:var(--mint)}header{position:sticky;top:0;z-index:10;background:rgba(7,24,43,.97);border-bottom:1px solid rgba(255,255,255,.1);color:#fff}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.03em;font-size:14px;direction:ltr;text-align:left}.mark{width:48px;height:48px;object-fit:contain;border-radius:10px}.brand small{display:block;color:#9db3c8;font-size:9px;letter-spacing:.16em}.links{display:flex;align-items:center;gap:22px}.links a{text-decoration:none;color:#d5e1ec;font-size:13px}.links a:hover{color:var(--blue)}.lang,.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:10px 16px;text-decoration:none;font-weight:700;font-size:13px}.lang{border:1px solid #58738d;color:#fff}.nav-cta,.btn.primary{background:var(--blue);color:#06182a}.menu{display:none;background:none;border:1px solid #466078;color:white;border-radius:8px;padding:8px 12px;font-size:20px}.hero{background:radial-gradient(ellipse at 20% 20%,rgba(49,139,181,.27),transparent 36%),linear-gradient(130deg,#07182b,#0d2945 70%,#123a55);color:#fff;padding:100px 0}.eyebrow{color:var(--mint);font-size:12px;letter-spacing:.08em;font-weight:800}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.25;max-width:850px;margin:20px 0}.hero h1 span{color:var(--blue)}.hero p{max-width:730px;color:#c4d4e3;font-size:18px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{border:1px solid #66819a;color:#fff}.hero-note{margin-top:40px;color:#9eb4c8;font-size:12px}.trust{background:#0b2138;color:#d3e2ee}.trust .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:17px 0}.trust b{color:var(--mint)}section{padding:78px 0}.section-head{max-width:760px;margin-bottom:35px}.kicker{color:#1685ad;font-weight:800;font-size:12px}.section-head h2{font-size:clamp(28px,4vw,43px);line-height:1.35;margin:8px 0 12px;color:var(--navy)}.section-head p,.intro-copy p{color:var(--muted);font-size:16px}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.principles{display:grid;gap:13px}.principle{border:1px solid var(--line);border-radius:12px;padding:17px 20px}.principle b{display:block;color:var(--navy)}.principle span{font-size:14px;color:var(--muted)}.product,.method{background:var(--paper)}.product-card{background:linear-gradient(135deg,#0b2138,#123b57);border-radius:20px;color:#fff;padding:clamp(25px,5vw,50px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.product-card h3{font-size:clamp(26px,3.5vw,38px);line-height:1.3;margin:12px 0}.product-card p{color:#c2d3e2}.pill{display:inline-block;border:1px solid rgba(139,224,194,.45);color:var(--mint);border-radius:99px;padding:4px 11px;font-size:11px;font-weight:800}.deliverables{display:grid;gap:11px}.deliverable{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);padding:13px 15px;border-radius:10px;color:#e3edf5;font-size:14px}.deliverable b{color:var(--blue);margin-left:8px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{border:1px solid var(--line);border-radius:13px;padding:23px}.num{color:#1685ad;font-size:12px;font-weight:850}.service h3{margin:9px 0;color:var(--navy);font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border-top:2px solid #65c7df;padding:16px 12px 0 0}.step strong{font-size:12px;color:#1685ad}.step h3{margin:7px 0;color:var(--navy);font-size:17px}.step p{font-size:13px;color:var(--muted);margin:0}.cta{background:var(--navy);color:#fff;text-align:center}.cta .section-head{margin:0 auto 25px}.cta .section-head h2{color:#fff}.cta .section-head p{color:#b8cad9}.cta .actions{justify-content:center}.disclaimer{font-size:12px;color:#a8bdcf;margin-top:18px}footer{background:#04111f;color:#9fb2c4;padding:28px 0;font-size:12px}.footer-brand{display:flex;justify-content:center;margin:0 auto 22px}.footer-brand img{display:block;width:min(390px,100%);height:auto;border-radius:10px;background:#fff}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot a{color:#c8d9e6;text-decoration:none}
-@media(max-width:850px){.links{display:none;position:absolute;top:75px;left:0;right:0;background:#07182b;padding:18px 22px;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.intro-grid,.product-card{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.wrap{width:calc(100% - 32px)}.top .wrap{font-size:10px}.hero{padding:70px 0}.hero p{font-size:16px}.services,.steps{grid-template-columns:1fr}section{padding:60px 0}.brand{font-size:11px}.mark{width:42px;height:42px}}
-</style></head>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Alexandria',Tahoma,Arial,sans-serif;font-weight:400;color:var(--ink);line-height:1.9;background:#fff}
+h1,h2,h3,h4,b,strong,.btn,.lang,.nav-cta{font-family:'Alexandria',Tahoma,Arial,sans-serif;font-weight:700}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+a{color:inherit}
+.top{background:var(--navy);color:#d7e5f2;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+.top strong{color:var(--mint)}
+header{position:sticky;top:0;z-index:10;background:rgba(7,24,43,.97);border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.03em;font-size:14px;direction:ltr;text-align:left}
+.mark{width:48px;height:48px;object-fit:contain;border-radius:10px}
+.brand small{display:block;color:#9db3c8;font-size:9px;letter-spacing:.16em}
+.links{display:flex;align-items:center;gap:22px}
+.links a{text-decoration:none;color:#d5e1ec;font-size:13px}
+.links a:hover{color:var(--blue)}
+.lang,.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;padding:10px 16px;text-decoration:none;font-weight:700;font-size:13px}
+.lang{border:1px solid #58738d;color:#fff}
+.nav-cta,.btn.primary{background:var(--blue);color:#06182a}
+.menu{display:none;background:none;border:1px solid #466078;color:white;border-radius:8px;padding:8px 12px;font-size:20px}
+.hero{background:radial-gradient(ellipse at 20% 20%,rgba(49,139,181,.27),transparent 36%),linear-gradient(130deg,#07182b,#0d2945 70%,#123a55);color:#fff;padding:100px 0}
+.eyebrow{color:var(--mint);font-size:12px;letter-spacing:.08em;font-weight:800}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.4;max-width:850px;margin:20px 0}
+.hero h1 span{color:var(--blue)}
+.hero p{max-width:730px;color:#c4d4e3;font-size:18px;margin:0 0 25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn.secondary{border:1px solid #66819a;color:#fff}
+.hero-note{margin-top:40px;color:#9eb4c8;font-size:12px}
+.trust{background:#0b2138;color:#d3e2ee}
+.trust .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:17px 0}
+.trust b{color:var(--mint)}
+section{padding:78px 0}
+.section-head{max-width:760px;margin-bottom:35px}
+.kicker{color:#1685ad;font-weight:800;font-size:12px}
+.section-head h2{font-size:clamp(28px,4vw,43px);line-height:1.5;margin:8px 0 12px;color:var(--navy)}
+.section-head p,.intro-copy p{color:var(--muted);font-size:16px}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.principles{display:grid;gap:13px}
+.principle{border:1px solid var(--line);border-radius:12px;padding:17px 20px}
+.principle b{display:block;color:var(--navy)}
+.principle span{font-size:14px;color:var(--muted)}
+.product,.method{background:var(--paper)}
+.product-card{background:linear-gradient(135deg,#0b2138,#123b57);border-radius:20px;color:#fff;padding:clamp(25px,5vw,50px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.product-card h3{font-size:clamp(26px,3.5vw,38px);line-height:1.5;margin:12px 0}
+.product-card p{color:#c2d3e2}
+.pill{display:inline-block;border:1px solid rgba(139,224,194,.45);color:var(--mint);border-radius:99px;padding:4px 11px;font-size:11px;font-weight:800}
+.deliverables{display:grid;gap:11px}
+.deliverable{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);padding:13px 15px;border-radius:10px;color:#e3edf5;font-size:14px}
+.deliverable b{color:var(--blue);margin-left:8px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{border:1px solid var(--line);border-radius:13px;padding:23px}
+.num{color:#1685ad;font-size:12px;font-weight:850}
+.service h3{margin:9px 0;color:var(--navy);font-size:18px}
+.service p{margin:0;color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.step{border-top:2px solid #65c7df;padding:16px 12px 0 0}
+.step strong{font-size:12px;color:#1685ad}
+.step h3{margin:7px 0;color:var(--navy);font-size:17px}
+.step p{font-size:13px;color:var(--muted);margin:0}
+.cta{background:var(--navy);color:#fff;text-align:center}
+.cta .section-head{margin:0 auto 25px}
+.cta .section-head h2{color:#fff}
+.cta .section-head p{color:#b8cad9}
+.cta .actions{justify-content:center}
+.disclaimer{font-size:12px;color:#a8bdcf;margin-top:18px}
+footer{background:#04111f;color:#9fb2c4;padding:28px 0;font-size:12px}
+.footer-brand{display:flex;justify-content:center;margin:0 auto 22px}
+.footer-brand img{display:block;width:min(390px,100%);height:auto;border-radius:10px;background:#fff}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#c8d9e6;text-decoration:none}
+@media(max-width:850px){
+.links{display:none;position:absolute;top:75px;left:0;right:0;background:#07182b;padding:18px 22px;flex-direction:column;align-items:flex-start}
+.links.open{display:flex}
+.menu{display:block}
+.nav-cta{display:none}
+.intro-grid,.product-card{grid-template-columns:1fr}
+.services{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:540px){
+.wrap{width:calc(100% - 32px)}
+.top .wrap{font-size:10px}
+.hero{padding:70px 0}
+.hero p{font-size:16px}
+.services,.steps{grid-template-columns:1fr}
+section{padding:60px 0}
+.brand{font-size:11px}
+.mark{width:42px;height:42px}
+}
+</style>
+</head>
 <body>
 <div class="top"><div class="wrap"><span><strong>مقرنا البحرين</strong> · نبدأ من الخليج ونتطلع للعالم</span><span>ذكاء بشري. ذكاء اصطناعي أفضل.</span></div></div>
-<header><div class="wrap nav"><a class="brand" href="#home"><img class="mark" src="gulf-ai-emblem.png" alt="شعار Gulf AI Data Labs"><span>GULF AI DATA LABS<small>DATA · LANGUAGE · EVALUATION</small></span></a><nav class="links" id="navlinks"><a href="#about">من نحن</a><a href="#benchmark">تقييم العربية الخليجية</a><a href="#services">خدماتنا</a><a href="#approach">منهجية العمل</a><a href="#contact">تواصل معنا</a></nav><a class="lang" href="index.html" lang="en" dir="ltr">English</a><button class="menu" id="menubtn" aria-label="فتح القائمة">☰</button></div></header>
-<main><section class="hero" id="home"><div class="wrap"><span class="eyebrow">خبرة لغوية إقليمية للذكاء الاصطناعي</span><h1>هل يفهم الذكاء الاصطناعي <span>لهجتنا الخليجية؟</span></h1><p>نعمل على تطوير خدمات البيانات والتقييم البشري لمساعدة فرق الذكاء الاصطناعي على قياس مدى فهم أنظمتها للعربية الخليجية، واللهجات والسياقات المحلية.</p><div class="actions"><a class="btn primary" href="#benchmark">اكتشف مجال التقييم</a><a class="btn secondary" href="#contact">ابدأ محادثة معنا</a></div><div class="hero-note">البحرين · العربية الخليجية · جودة الذكاء الاصطناعي بمشاركة الإنسان</div></div></section>
+<header><div class="wrap nav"><a class="brand" href="#home"><img class="mark" src="gulf-ai-emblem.png" alt="شعار Gulf AI Data Labs"><span>GULF AI DATA LABS<small>DATA · LANGUAGE · EVALUATION</small></span></a><nav class="links" id="navlinks"><a href="#about">من نحن</a><a href="#benchmark">تقييم العربية الخليجية</a><a href="#services">خدماتنا</a><a href="#approach">منهجية العمل</a><a href="#contact">تواصل معنا</a></nav><a class="lang" href="index.html" lang="en" dir="ltr">English</a><button class="menu" id="menubtn" aria-label="فتح القائمة" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><span class="eyebrow">خبرة لغوية إقليمية للذكاء الاصطناعي</span><h1>هل يفهم الذكاء الاصطناعي <span>لهجتنا الخليجية؟</span></h1><p>نعمل على تطوير خدمات البيانات والتقييم البشري لمساعدة فرق الذكاء الاصطناعي على قياس مدى فهم أنظمتها للعربية الخليجية، واللهجات والسياقات المحلية.</p><div class="actions"><a class="btn primary" href="#benchmark">اكتشف مجال التقييم</a><a class="btn secondary" href="#contact">ابدأ محادثة معنا</a></div><div class="hero-note">البحرين · العربية الخليجية · جودة الذكاء الاصطناعي بمشاركة الإنسان</div></div></section>
 <div class="trust"><div class="wrap"><span><b>01</b> تركيز على اللغة الخليجية</span><span><b>02</b> مراجعة بشرية</span><span><b>03</b> معايير تقييم واضحة</span><span><b>04</b> من البحرين</span></div></div>
 <section id="about"><div class="wrap intro-grid"><div class="intro-copy"><span class="kicker">من نحن</span><div class="section-head"><h2>فهم محلي للغة يدعم قرارات ذكاء اصطناعي أفضل.</h2><p>Gulf AI Data Labs مبادرة مقرها البحرين، وتركز على جودة البيانات والتقييم البشري لأنظمة الذكاء الاصطناعي.</p></div><p>نبدأ من تحدٍ عملي: قد تنتج أنظمة الذكاء الاصطناعي لغة عربية سلسة، لكنها لا تفهم دائماً اللهجة أو المقصود أو السياق الثقافي والتفاصيل المهمة في المحادثات الخليجية اليومية.</p><p>نعمل على تطوير أساليب تقييم منظمة تساعد على تحديد هذه الفجوات وشرحها وتحسينها.</p></div><div class="principles"><div class="principle"><b>اللغة في سياقها</b><span>تقييم المعنى واللهجة والنبرة والتعابير المحلية، وليس مطابقة الكلمات فقط.</span></div><div class="principle"><b>مراجعة يقودها الإنسان</b><span>استخدام معايير موثقة وحكم بشري مدروس لمراجعة مخرجات النماذج.</span></div><div class="principle"><b>نطاق عمل واضح</b><span>البدء بمشاريع تجريبية محددة ومخرجات واضحة وبيان صريح للحدود.</span></div></div></div></section>
 <section class="product" id="benchmark"><div class="wrap"><div class="product-card"><div><span class="pill">منتجنا الأول · مشروع تجريبي قيد التطوير</span><h3>مقياس تقييم الذكاء الاصطناعي للعربية الخليجية</h3><p>مشروع تقييم منظم لدراسة كيفية استجابة أنظمة الذكاء الاصطناعي للمطالبات المكتوبة باللهجات الخليجية، مع بداية تركز على اللهجتين البحرينية والسعودية.</p><p>نعمل على إعداد مجموعة بيانات معيارية وإجابات مرجعية وآلية للتقييم. هذا المشروع ليس معياراً صناعياً معتمداً حتى الآن، ولا ندعي وجود نتائج أداء نهائية في هذه المرحلة.</p><a class="btn primary" href="mailto:info@gulfaidatalabs.com?subject=Gulf%20Arabic%20AI%20Benchmark%20Pilot">استفسر عن المشروع التجريبي</a></div><div class="deliverables"><div class="deliverable"><b>01</b> مطالبات وحالات اختبار باللهجات</div><div class="deliverable"><b>02</b> إجابات مرجعية ومعايير تقييم</div><div class="deliverable"><b>03</b> مراجعة بشرية لإجابات الذكاء الاصطناعي</div><div class="deliverable"><b>04</b> نتائج وملاحظات للتحسين</div></div></div></div></section>
 <section id="services"><div class="wrap"><div class="section-head"><span class="kicker">خدماتنا</span><h2>خدمات مركزة أساسها الجودة.</h2><p>مجالاتنا الأولية مصممة لدعم الفرق التي تعمل على البيانات اللغوية وأنظمة الذكاء الاصطناعي.</p></div><div class="services"><article class="service"><span class="num">01 / التقييم</span><h3>تقييم إجابات الذكاء الاصطناعي</h3><p>مراجعة المخرجات من حيث الصلة والدقة واتباع التعليمات والنبرة وجودة اللغة وفق معايير محددة.</p></article><article class="service"><span class="num">02 / اللغة</span><h3>جودة العربية الخليجية</h3><p>فحص فهم اللهجات والتعابير المحلية والمقصد الحواري والسياق الإقليمي.</p></article><article class="service"><span class="num">03 / البيانات</span><h3>وسم البيانات وتصنيفها</h3><p>تصنيف ومراجعة النصوص وفق اللغة والمقصد وفئات أخرى يتم الاتفاق عليها للمشروع.</p></article></div></div></section>
 <section class="method" id="approach"><div class="wrap"><div class="section-head"><span class="kicker">كيف نعمل</span><h2>خطوات واضحة من السؤال إلى النتيجة.</h2><p>يبدأ كل تعاون بتحديد النطاق وطريقة المراجعة والمخرجات العملية المتفق عليها.</p></div><div class="steps"><div class="step"><strong>الخطوة 01</strong><h3>تحديد الهدف</h3><p>الاتفاق على اللغة وحالة الاستخدام وأبعاد التقييم ومعايير النجاح.</p></div><div class="step"><strong>الخطوة 02</strong><h3>إعداد الاختبار</h3><p>بناء المطالبات والمواد المرجعية وإرشادات التقييم أو مراجعتها.</p></div><div class="step"><strong>الخطوة 03</strong><h3>التقييم</h3><p>مراجعة إجابات النموذج وفق المعايير المتفق عليها وتوثيق الأدلة.</p></div><div class="step"><strong>الخطوة 04</strong><h3>عرض النتائج</h3><p>تقديم ملخص منظم للملاحظات والدرجات وفرص التحسين.</p></div></div></div></section>
-<section class="cta" id="contact"><div class="wrap"><div class="section-head"><span class="kicker">لنتواصل</span><h2>لديك تحدٍ يتعلق بلغة الذكاء الاصطناعي؟</h2><p>أخبرنا عما تعمل عليه أو عما تحتاج إلى تقييمه. يسعدنا مناقشة مشروع تجريبي أو مشروع بيانات مناسب.</p></div><div class="actions"><a class="btn primary" href="mailto:info@gulfaidatalabs.com?subject=Project%20Enquiry">راسل Gulf AI Data Labs</a><a class="btn secondary" href="mailto:info@gulfaidatalabs.com?subject=Expert%20Interest">أبدِ اهتمامك بالعمل معنا</a></div><p class="disclaimer">تعمل Gulf AI Data Labs حالياً على تطوير خدماتها ومشروعها التجريبي الأول. ويتم تأكيد توفر المشاريع ونطاقها بشكل منفصل.</p></div></section></main>
+<section class="cta" id="contact"><div class="wrap"><div class="section-head"><span class="kicker">لنتواصل</span><h2>لديك تحدٍ يتعلق بلغة الذكاء الاصطناعي؟</h2><p>أخبرنا عما تعمل عليه أو عما تحتاج إلى تقييمه. يسعدنا مناقشة مشروع تجريبي أو مشروع بيانات مناسب.</p></div><div class="actions"><a class="btn primary" href="mailto:info@gulfaidatalabs.com?subject=Project%20Enquiry">راسل Gulf AI Data Labs</a><a class="btn secondary" href="mailto:info@gulfaidatalabs.com?subject=Expert%20Interest">أبدِ اهتمامك بالعمل معنا</a></div><p class="disclaimer">تعمل Gulf AI Data Labs حالياً على تطوير خدماتها ومشروعها التجريبي الأول. ويتم تأكيد توفر المشاريع ونطاقها بشكل منفصل.</p></div></section>
+</main>
 <footer><div class="wrap"><div class="footer-brand"><img src="gulf-ai-data-labs-logo.webp" alt="الشعار الرسمي لشركة Gulf AI Data Labs"></div><div class="foot"><span>© 2026 Gulf AI Data Labs · البحرين</span><span><a href="privacy-ar.html">إشعار الخصوصية</a> · <a href="mailto:info@gulfaidatalabs.com">تواصل معنا</a></span><span>ذكاء بشري. ذكاء اصطناعي أفضل.</span></div></div></footer>
-<script>const menu=document.getElementById('menubtn');const links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
-</body></html>
+<script>
+const menu=document.getElementById('menubtn');
+const links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{
+  const open=links.classList.toggle('open');
+  menu.setAttribute('aria-expanded',String(open));
+});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  links.classList.remove('open');
+  menu.setAttribute('aria-expanded','false');
+}));
+</script>
+</body>
+</html>
